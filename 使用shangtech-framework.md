@@ -46,3 +46,8 @@ Pagination<T> findPage(QueryBean queryBean, Pagination<T> pagination);
 Pagination<T> findAllByPage(Pagination<T> pagination);
 Pagination<T> findAllByPage(Pagination<T> pagination, String orderBy);
 ```
+Service使用示例
+
+```
+
+```
